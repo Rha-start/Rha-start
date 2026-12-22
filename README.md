@@ -25,7 +25,13 @@ Mi formación también abarca el desarrollo de software, aplicaciones web y móv
 
 ### AppDuocIA　<sub>EN DISEÑO · PROYECTO PRIVADO</sub>
 
-Estoy diseñando un asistente para Android que ayude a organizar el semestre y preparar evaluaciones con materiales propios. Quiero explorar con Python cómo se relacionan el tiempo de estudio, el tipo de evaluación y las calificaciones.
+Proyecto personal de una aplicación Android que integra inteligencia artificial y ciencia de datos en la gestión académica.
+
+Contempla el desarrollo de un asistente inteligente capaz de facilitar la organización del semestre, la preparación de evaluaciones y la consulta de materiales de estudio.
+
+También incorpora el análisis del rendimiento académico y la exploración de modelos predictivos mediante técnicas de Machine Learning.
+
+**Tecnologías previstas**: `Kotlin` `Python` `SQL` `Jupyter Notebook`
 
 ## Práctica profesional <img align="right" src="onda.png" width="24%" alt="">
 

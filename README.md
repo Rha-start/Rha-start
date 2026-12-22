@@ -1,6 +1,8 @@
 ![Christian · Inteligencia artificial y ciencia de datos](eter.gif)
 
-**Estudio Ingeniería en Informática y desarrollo aplicaciones para Android y la web.**
+**Estudio Ingeniería en Informática con mención en Ciencia de Datos.**
+
+Como parte de mi carrera, he aprendido a desarrollar aplicaciones para Android y la web.
 
 Me interesa entender cómo se pueden usar los datos para hacer predicciones. Con esa meta, estoy complementando mi formación en estadística y SQL con un optativo de Machine Learning.
 

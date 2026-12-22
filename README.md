@@ -1,3 +1,5 @@
+![Christian · Inteligencia artificial y ciencia de datos](eter.gif)
+
 # Hola, soy Christian 👋
 
 Soy estudiante de Ingeniería en Informática, actualmente finalizando mi segundo año y preparándome para la salida intermedia de Analista Programador.

@@ -2,9 +2,9 @@
 
 **Estudio Ingeniería en Informática con mención en Ciencia de Datos.**
 
-Como parte de mi carrera, he aprendido a desarrollar aplicaciones para Android y la web.
+Me interesa la inteligencia artificial, el Machine Learning y el análisis de datos, especialmente su aplicación en la resolución de problemas reales y la toma de decisiones.
 
-Me interesa entender cómo se pueden usar los datos para hacer predicciones. Con esa meta, estoy complementando mi formación en estadística y SQL con un optativo de Machine Learning.
+Mi formación también abarca el desarrollo de software, aplicaciones web y móviles, bases de datos y fundamentos de computación en la nube.
 
 ## Proyectos destacados <img align="right" src="onda.png" width="24%" alt="">
 
